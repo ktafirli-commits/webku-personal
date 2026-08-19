@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KODAM VI/MLW</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div id="loader">
+    <div class="loader-content">
+        <img src="img/AD.png" alt="Logo TNI AD">
+        <div class="spinner"></div>
+        <p>Memuat Halaman...</p>
+    </div>
+</div>
+		<nav>
+			<div class="wrapper">
+				<div class="logo"><a href="">KODAM VI/MLW</div>
+					<div class="menu">
+						<ul>
+							<li><a href="MULAWARMAN.html" class="putih-biru">HOME</a></li>
+							<li><a href="PROFIL.html" class="putih-biru">PROFIL</a></li>
+							<li><a href="Sejarah.html" class="putih-biru">SEJARAH</a></li>
+							<li><a href="" class="tbl-biru">sign up</a></li>
+						</ul>
+					</div>
+			</div>
+		</nav>
+		<div id="room">
+		<div class="border">
+			<P>SEJARAH</P>
+		</div>
+	</div>
+		<section class="sejarah">
+			<div class="video-countainer">
+				<iframe src="https://www.youtube.com/embed/7Qnbim7ZcSY" title="youtube video" allowfullscreen>
+				</iframe>
+				<h2>Sejarah Kodam VI Mulawarman</h2>
+				<p><b>Komando Daerah Militer VI/Mulawarman</b><br/>Kodam VI/Mulawarman merupakan komando kewilayahan TNI Angkatan Darat 
+					yang saat ini membawahi wilayah Kalimantan Timur dan Kalimantan Utara. Markas besarnya berada di Balikpapan. Nama "Mulawarman" 
+					diambil dari Raja Mulawarman, penguasa Kerajaan Kutai Martadipura pada abad ke-5 M, sebagai penghormatan terhadap sejarah dan budaya Kalimantan.
+				</p>
+				<p>
+					<b>19 Juli 1958</b><br/> Kodam VI/Mulawarman resmi dibentuk sebagai bagian dari penataan organisasi 
+					TNI AD di Kalimantan. Saat itu wilayah Kalimantan dibagi ke dalam beberapa komando daerah militer 
+					untuk meningkatkan pembinaan teritorial dan pertahanan.
+				</p>
+				<p>
+					<b>1985</b><br/> Dalam rangka reorganisasi TNI AD, Kodam VI/Mulawarman dilebur ke dalam 
+					Kodam VI/Tanjungpura sehingga nama Kodam Mulawarman tidak lagi digunakan sebagai komando
+					tersendiri.
+				</p>
+				<p>
+					<b>28 Juni 2010 </b><br/> Kodam VI/Mulawarman diaktifkan kembali melalui pemekaran Kodam VI/Tanjungpura. 
+					Sejak saat itu wilayah kerjanya meliputi Kalimantan Timur dan Kalimantan Utara, sedangkan
+					Kalimantan Barat berada di bawah Kodam XII/Tanjungpura.
+				</p>
+				<p>
+					<b>Tugas dan peran</b><br/>
+
+					Sebagai komando kewilayahan TNI AD, Kodam VI/Mulawarman memiliki tugas utama:<br/>
+
+					Menyelenggarakan pembinaan teritorial di wilayah tanggung jawabnya.
+					Menjaga pertahanan dan keamanan darat bersama unsur TNI dan pemerintah daerah.
+					Mendukung penanggulangan bencana, pengamanan objek vital nasional, dan operasi militer
+					selain perang.Mengamankan wilayah strategis Kalimantan, termasuk kawasan perbatasan 
+					Indonesia–Malaysia serta mendukung pengamanan kawasan Ibu Kota Nusantara.<br/>
+
+					Dengan posisi strategis Kalimantan sebagai lokasi Ibu Kota Nusantara (IKN), peran Kodam VI/Mulawarman semakin penting dalam 
+					mendukung stabilitas keamanan dan pertahanan di wilayah tersebut.
+				</p>
+			</div>
+		</section>
+		<div id="copyright">
+		<div class="wrapper">
+			&copy; 2026. <b>Mulawarman</b> All right reserverd.
+		</div>
+	</div>
+	
+	<script>
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link=>{
+    link.addEventListener("click",function(e){
+
+        const tujuan = this.getAttribute("href");
+
+        if(tujuan !== ""){
+
+            e.preventDefault();
+
+            document.getElementById("loader").classList.add("active");
+
+            setTimeout(function(){
+                window.location.href = tujuan;
+            },1200);
+
+        }
+
+    });
+});
+</script>
+</body>
+</html>

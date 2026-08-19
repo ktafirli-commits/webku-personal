@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KODAM VI/MLW</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div id="loader">
+    <div class="loader-content">
+        <img src="AD.png" alt="Logo TNI AD">
+        <div class="spinner"></div>
+        <p>Memuat Halaman...</p>
+    </div>
+</div>
+    <nav>
+		<div class="wrapper">
+			<div class="logo"><a href="">KODAM VI/MLW</div>
+				<div class="menu">
+					<ul>
+						<li><a href="MULAWARMAN.html" class="putih-biru">HOME</a></li>
+						<li><a href="PROFIL.html" class="putih-biru">PROFIL</a></li>
+						<li><a href="Sejarah.html" class="putih-biru">SEJARAH</a></li>
+						<li><a href="" class="tbl-biru">sign up</a></li>	
+					</ul>
+				</div>
+		</div>
+	</nav>
+	<div id="room">
+		<div class="border">
+			<P>PROFILE</P>
+		</div>
+	</div>
+    <div class="images">
+        <img src="img/mlw.png" alt="" width="600">
+    </div>
+	<section class="sejarah">
+		<div class="table">
+				<h2>SATUAN JAJARAN KODAM VI MULAWARMAN</h2>
+				<p><b>1. RINDAM VI MULAWARMAN</b></p>
+				<p>
+					<b>2. BRIGIF 24/BC</b>
+				</p>
+				<p>
+					<b>A. YONIF 613/RJA</b>
+				</p>
+				<p>
+					<b>B. YONIF 614/RJP</b>
+				</p>
+				<p>
+					<b>3. BRIGIF TP 85/BTC</b>
+				</p>
+				<p>
+					<b>A. YONIF TP 826/BTB</b>
+				</p>
+				<p>
+					<b>B. YONIF TP 827/MCY</b>
+				</p>
+				<p>
+					<b>4. BRIGIF TP 32/MANGKALIHAT</b>
+				</p>
+				<p>
+					<b>A. YONIF TP 879/RC</b>
+				</p>
+				<p>
+					<b>B. YONIF TP 880/BN</b>
+				</p>
+				<p>
+					<b>C. YONIF TP 881/BD</b>
+				</p>
+				<p>
+					<b>5. KODIM 0905/BPP</b>
+				</p>
+				<p>
+					<b>6. YONIF 600/MDG</b>
+				</p>
+				<p>
+					<b>7. YONIF 611/AWL</b>
+				</p>
+				<p>
+					<b>8. YONKAV 13/SL</b>
+				</p>
+				<p>
+					<b>9. YONARMED 18/BRK</b>
+				</p>
+				<p>
+					<b>10. YONARHANUD 7/ABC</b>
+				</p>
+				<p>
+					<b>11. YONZIPUR 17/AD</b>
+				</p>
+				<p>
+					<b>12. DENINTELDAM VI/MLW</b>
+				</p>
+				<p>
+					<b>13. DENZIPUR 8/GM</b>
+				</p>
+				<p>
+					<b>14. KIKAV 13/MTC</b>
+				</p>
+				<p>
+					<b>15. KOREM 091/ASN (AJI SURYA NATAKUSUMA)</b>
+				</p>
+				<p>
+					<b>A. KODIM 0901/SMD</b>
+				</p>
+				<p>
+					<b>B. KODIM 0902/BRU</b>
+				</p>
+				<p>
+					<b>C. KODIM 0904/PSR</b>
+				</p>
+				<p>
+					<b>D. KODIM 0906/KKR</b>
+				</p>
+
+				<p>
+					<b>E. KODIM 0908/BTG</b>
+				</p>
+				<p>
+					<b>F. KODIM 0909/KTM</b>
+				</p>
+
+				<p>
+					<b>G. KODIM 0912/KBR</b>
+				</p>
+
+				<p>
+					<b>H. KODIM 0913/PPU</b>
+				</p>
+			</div>
+		</section>
+    <div id="copyright">
+		<div class="wrapper">
+			&copy; 2026. <b>Mulawarman</b> All right reserverd.
+		</div>
+	</div>
+	
+	<script>
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link=>{
+    link.addEventListener("click",function(e){
+
+        const tujuan = this.getAttribute("href");
+
+        if(tujuan !== ""){
+
+            e.preventDefault();
+
+            document.getElementById("loader").classList.add("active");
+
+            setTimeout(function(){
+                window.location.href = tujuan;
+            },1200);
+
+        }
+
+    });
+});
+</script>
+</body>
+</html>

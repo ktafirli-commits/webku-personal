@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KODAM VI/MLW</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div id="loader">
+    <div class="loader-content">
+        <img src="img/AD.png" alt="Logo TNI AD">
+        <div class="spinner"></div>
+        <p>Memuat Halaman...</p>
+    </div>
+</div>
+	<nav>
+		<div class="wrapper">
+			<div class="logo"><a href="">KODAM VI/MLW</div>
+				<div class="menu">
+					<ul>
+						<li><a href="MULAWARMAN.html" class="putih-biru">HOME</a></li>
+						<li><a href="PROFIL.html" class="putih-biru">PROFIL</a></li>
+						<li><a href="Sejarah.html" class="putih-biru">SEJARAH</a></li>
+						<li><a href="" class="tbl-biru">sign up</a></li>	
+					</ul>
+				</div>
+		</div>
+	</nav>
+	<div id="room">
+		<div class="border">
+			<P>HOME</P>
+		</div>
+	</div>
+	<div class="wrapper">
+		<!-- home -->
+		<section id="home">
+			<img src="img/mlw.png" width="400" height="300">
+			<div class="kolom">
+				<p class="deskripsi">Kodam VI Mulawarman</p>
+				<h2>Gawi manuntung waja sampai kaputing</h2>
+				<p>Komando Daerah Militer VI/Mulawarman (disingkat Kodam VI/MLW) merupakan kewilayahan pertahanan militer yang meliputi provinsi Kalimantan Utara dan Kalimantan Timur.
+				Kodam ini merupakan hasil likuidasi dari Kodam VI/Tanjungpura, yang pada tanggal 28 Juni 2010 dipecah secara resmi oleh KASAD Jenderal TNI George Toisutta menjadi 2 Kodam yaitu Kodam VI/Mulawarman dan Kodam XII/Tanjungpura.Nama "Mulawarman" diambil dari nama raja Kerajaan Kutai Martapura, Mulavarman, yang memerintah pada abad ke-4 hingga 5 masehi di wilayah Kutai, Kalimantan Timur.</p>
+ 
+			</div>
+		</section>
+
+		<!-- courses -->
+		<section>
+			<div class="kolom">
+				<p class="deskripsi">Kodam VI Mulawarman</p>
+				<h2>Visi & Misi</h2>
+				<p><b>Visi Kodam VI/Mulawarman</b><br/>
+				Mewujudkan prajurit Kodam VI/Mlw yang solid, profesional, tangguh, berwawasan kebangsaan dan dicintai rakyat dalam rangka melindungi segenap bangsa dan seluruh tumpah darah Indonesia demi terciptanya ketahanan nasional di wilayah Kalimantan.</p>
+				<p><b>Misi Kodam VI/Mulawarman</b><br/>
+				1. Mewujudkan kekuatan, kemampuan dan gelar kekuatan Kodam VI/Mlw yang profesional dan modern dalam penyelenggaraan pertahanan NKRI di darat wilayah Kalimantan.
+				2. Meningkatkan dan memperkokoh jati diri prajurit TNI AD Kodam VI/Mlw yang tangguh yang memiliki keunggulan moral, rela berkorban dan pantang menyerah dalam menjaga kedaulatan negara dan mempertahankan integritas keutuhan wilayah NKRI yang berlandaskan Sapta Marga dan Sumpah Prajurit.
+				3. Mewujudkan kualitas prajurit TNI AD Kodam VI/Mlw yang memiliki penguasaan ilmu dan keterampilan prajurit melalui pembinaan doktrin, pendidikan dan latihan yang sistematis serta meningkatkan kesejahteraan.
+				4. Mewujudkan kesiapan operasional penindakan ancaman baik dari luar maupun dari dalam negeri dalam bentuk ancaman tradisional maupun non tradisional.
+				5. Mewujudkan kerja sama latihan militer dengan negara Malaysia dalam rangka untuk meningkatkan profesionalisme prajurit .
+				6. Mewujudkan kemanunggalan TNI-Rakyat sebagai roh kekuatan TNI dalam upaya pertahanan negara di Kalimantan.</p>
+			</div>
+			<div class="foto"><img src="img/aaa.png"></div>
+		</section>
+		<section>
+			<div class="tengah">
+				<div class="kolom">
+					<h2 class="deskripsi">Institusi Terkait</h2>
+					<p>TENTARA NASIONAL INDONESIA</p>
+				</div>
+				<<div class="tutor-list">
+					<div class="kartu-tutor">
+						<img src="img/kemhan.png">
+						<p>Kemhan</p>
+					</div>
+					<div class="kartu-tutor">
+						<img src="img/AU.png">
+						<p>TNI AU</p>
+					</div>
+					<div class="kartu-tutor">
+						<img src="img/AD.png">
+						<p>TNI AD</p>
+					</div>
+					<div class="kartu-tutor">
+						<img src="img/AL.png">
+						<p>TNI AL</p>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+	<div id="copyright">
+		<div class="wrapper">
+			&copy; 2026. <b>Mulawarman</b> All right reserverd.
+		</div>
+	</div>
+	<script>
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link=>{
+    link.addEventListener("click",function(e){
+
+        const tujuan = this.getAttribute("href");
+
+        if(tujuan !== ""){
+
+            e.preventDefault();
+
+            document.getElementById("loader").classList.add("active");
+
+            setTimeout(function(){
+                window.location.href = tujuan;
+            },1200);
+
+        }
+
+    });
+});
+</script>
+</body>
+</html> 
